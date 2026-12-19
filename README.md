@@ -32,7 +32,7 @@
 </details>
 
 <p align="center">
-  <a href="https://github.com/Sushil2k4/RankedIn"><img src="assets/ranked.svg" alt="RankedIn. Resume matching. Links to the repository." width="100%"></a>
+  <a href="https://ranked-in.vercel.app/"><img src="assets/ranked.svg" alt="RankedIn. Resume matching. Links to the repository." width="100%"></a>
 </p>
 
 My team won **first place at the Samsung Innovation Campus hackathon** with RankedIn. Each match has a score you can trace back to skills, experience and education.
