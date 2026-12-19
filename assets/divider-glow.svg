@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="presentation">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#AA56FF" stop-opacity="0"/><stop offset=".5" stop-color="#FF369D"/><stop offset="1" stop-color="#AA56FF" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="13" width="1200" height="2" fill="url(#l)" opacity=".6"/>
+<path d="M0 -8 L4 0 L0 8 L-4 0Z" fill="#fff" transform="translate(0,14)"><animateTransform attributeName="transform" type="translate" values="0,14;1200,14" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/></path>
+</svg>

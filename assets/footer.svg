@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Thanks for stopping by. Sushil Kumar Mishra."><defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FF369D"/><stop offset="1" stop-color="#AA56FF"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0.5" r="0.7"><stop offset="0" stop-color="#7928E8" stop-opacity=".35"/><stop offset="1" stop-color="#7928E8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="220" rx="14" fill="#0b0a10"/>
+<path d="M0 120 C 200 60, 400 180, 600 120 S 1000 60, 1200 120 V220 H0Z" fill="url(#g)" opacity=".18"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 120 C 200 60, 400 180, 600 120 S 1000 60, 1200 120 V220 H0Z;M0 120 C 200 180, 400 60, 600 120 S 1000 180, 1200 120 V220 H0Z;M0 120 C 200 60, 400 180, 600 120 S 1000 60, 1200 120 V220 H0Z"/></path>
+<path d="M0 140 C 250 90, 450 190, 700 140 S 1050 100, 1200 140 V220 H0Z" fill="#AA56FF" opacity=".12"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 140 C 250 90, 450 190, 700 140 S 1050 100, 1200 140 V220 H0Z;M0 140 C 250 190, 450 90, 700 140 S 1050 180, 1200 140 V220 H0Z;M0 140 C 250 90, 450 190, 700 140 S 1050 100, 1200 140 V220 H0Z"/></path>
+<text x="600" y="78" text-anchor="middle" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="800" fill="#F7F3FF">Thanks for stopping by.</text>
+<text x="600" y="112" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" fill="#8F86A8">SUSHIL KUMAR MISHRA  /  CHENNAI  /  CLASS OF 2027</text>
+</svg>
