@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="148" height="44" viewBox="0 0 148 44" role="img" aria-label="Activity"><defs>
-<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FF369D"/><stop offset="1" stop-color="#AA56FF"/></linearGradient>
-<radialGradient id="glow" cx="1" cy="0.5" r="0.7"><stop offset="0" stop-color="#7928E8" stop-opacity=".35"/><stop offset="1" stop-color="#7928E8" stop-opacity="0"/></radialGradient>
-</defs>
-<rect x="1" y="1" width="146" height="42" rx="21" fill="#0b0a10" stroke="#25203a"/>
-<circle cx="22" cy="22" r="4" fill="#FF369D"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="38" y="27" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#ECE6F5">Activity</text></svg>
