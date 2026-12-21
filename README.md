@@ -68,7 +68,7 @@ A movie search that waits for a pause in typing before calling TMDB. Search acti
 <br>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Sushil2k4&theme=dark&hide_border=true&background=0B0A10&stroke=25203A&ring=FF369D&fire=AA56FF&currStreakLabel=FF369D&sideNums=F7F3FF&currStreakNum=FFFFFF&sideLabels=8F86A8&dates=8F86A8&border_radius=14" alt="GitHub streak">
+  <img height="170" src="https://streak-stats.demolab.com?user=Sushil2k4&theme=dark&hide_border=true&background=0B0A10&stroke=25203A&ring=FF369D&fire=AA56FF&currStreakLabel=FF369D&sideNums=F7F3FF&currStreakNum=FFFFFF&sideLabels=8F86A8&dates=8F86A8&border_radius=14&v=2" alt="GitHub streak">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sushil2k4&layout=compact&hide_border=true&bg_color=0B0A10&title_color=FF369D&text_color=F7F3FF&border_radius=14&card_width=400" alt="Top languages">
 </p>
 
