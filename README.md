@@ -91,7 +91,7 @@ Gemini organizes weekly practice for missing skills from a course catalog.<br>
 <a id="activity"></a>
 
 <p align="center">
-  <img width="600" src="https://streak-stats.demolab.com?user=Sushil2k4&hide_border=true&background=111C44&stroke=2A355C&ring=FF5A1F&fire=FF5A1F&currStreakNum=F2F4F8&sideNums=F2F4F8&currStreakLabel=5BE3B0&sideLabels=F2F4F8&dates=AEB3C6&border_radius=10" alt="GitHub contribution streak">
+  <img width="600" src="https://streak-stats.demolab.com?user=Sushil2k4&tz=Asia/Kolkata&hide_border=true&background=111C44&stroke=2A355C&ring=FF5A1F&fire=FF5A1F&currStreakNum=F2F4F8&sideNums=F2F4F8&currStreakLabel=5BE3B0&sideLabels=F2F4F8&dates=AEB3C6&border_radius=10&v=2" alt="GitHub contribution streak">
 </p>
 
 <p align="center"><img src="assets/v3/divider-b.svg" width="100%" alt=""></p>
