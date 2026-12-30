@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" fill="none">
+  <defs>
+    <linearGradient id="divGrad" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="1164" y2="0">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="50%" stop-color="#F2F4F8"/>
+      <stop offset="100%" stop-color="#5BE3B0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .div-pulse {
+      stroke: url(#divGrad);
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-dasharray: 72 1260;
+      animation: divGlide 4.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    @keyframes divGlide {
+      0% { stroke-dashoffset: 72; opacity: 0; }
+      10% { opacity: 0.95; }
+      85% { stroke-dashoffset: -1140; opacity: 0.95; }
+      95%, 100% { stroke-dashoffset: -1200; opacity: 0; }
+    }
+    .div-dot { animation: divDot 4.8s ease-out infinite; }
+    @keyframes divDot {
+      0%, 78% { opacity: 0.35; }
+      86% { opacity: 1; }
+      100% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <path d="M12 12H20M16 8V16" stroke="#8A94B8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M1180 12H1188M1184 8V16" stroke="#8A94B8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M36 12H1164" stroke="#8A94B8" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="3 7"/>
+  <path class="div-pulse" d="M36 12H1164" filter="url(#divGlow)"/>
+  <rect x="33" y="9" width="6" height="6" fill="#FF5A1F" opacity="0.85"/>
+  <circle class="div-dot" cx="1164" cy="12" r="3.5" fill="#5BE3B0"/>
+</svg>
